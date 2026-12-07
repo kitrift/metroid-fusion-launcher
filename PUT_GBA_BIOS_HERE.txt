@@ -1,0 +1,13 @@
+PUT_GBA_BIOS_HERE.txt
+
+Place your legally obtained GBA BIOS file next to EBOOT.PBP
+(i.e. in the folder "MetroidFusion") named exactly:
+
+    gba_bios.bin
+
+It must be the original 16 KB GBA BIOS dump (16 384 bytes).
+
+This build requires the BIOS: if the file cannot be read, the launcher
+stops with "Could not load BIOS image file."
+
+Only use a BIOS you are licensed to possess.

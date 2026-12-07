@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------
+# ROMs, BIOS dumps, saves and runtime configuration
+# ---------------------------------------------------------------
+*.gba
+*.GBA
+gba_bios*.bin
+*.sav
+*.svs
+*.state
+*.bin
+*.cfg
+
+# ---------------------------------------------------------------
+# Build artifacts
+# ---------------------------------------------------------------
+*.o
+*.elf
+*.prx
+*.bak
+PARAM.SFO
+
+# The release binary is tracked at the repository root; the copy
+# produced inside the vendor tree is a build by-product.
+vendor/TempGBA/EBOOT.PBP
+
+# ---------------------------------------------------------------
+# User data folders (created on the PSP at runtime)
+# ---------------------------------------------------------------
+SAVES/
+STATES/
+SNAPS/
+CONFIG/
+
+# Keep the ROM folder in the repository, but not its contents
+rom/*
+!rom/.gitkeep
+!rom/PUT_YOUR_GBA_ROM_HERE.txt
+
+# Release archives
+release/

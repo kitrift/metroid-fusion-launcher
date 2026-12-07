@@ -1,0 +1,11 @@
+PUT_YOUR_GBA_ROM_HERE.txt
+
+Place your legally obtained Metroid Fusion GBA ROM in this "rom" folder.
+
+Supported images:
+  - USA (AMTE) and Europe (AMTP) dumps (8 MB);
+  - fan translations and ROM hacks with a "METROID FUSION" title or an
+    8 MB / 16 MB image size.
+
+The file name does not matter; the launcher auto-detects the best ROM.
+Only use a ROM you legally own. Do not share or distribute game images.
